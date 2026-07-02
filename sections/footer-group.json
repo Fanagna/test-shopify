@@ -1,0 +1,70 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "2487333b-5ddc-42e5-9a86-342485aab456": {
+          "type": "link_list",
+          "settings": {
+            "heading": "<strong>Quick Links</strong>",
+            "menu": "footer"
+          }
+        },
+        "058ed2c3-6030-498b-b38e-e75d3df28804": {
+          "type": "text",
+          "settings": {
+            "heading": "<strong>Panstellar Shop</strong>",
+            "subtext": "<p>651 N Broad St, Ste 5, Middletown, DE, United States<br/>Mail : contact@panstellarshop.com<br/>Phone : 302 321 5459<br/>Monday-Friday : 07:30AM to 11:30AM EST</p>"
+          }
+        }
+      },
+      "block_order": [
+        "2487333b-5ddc-42e5-9a86-342485aab456",
+        "058ed2c3-6030-498b-b38e-e75d3df28804"
+      ],
+      "custom_css": [],
+      "settings": {
+        "color_scheme": "accent-1",
+        "newsletter_enable": true,
+        "newsletter_heading": "Subscribe to our emails",
+        "enable_follow_on_shop": true,
+        "show_social": true,
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "payment_enable": true,
+        "show_policy": false,
+        "margin_top": 0,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_hchjwd": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".fda-disclaimer {text-align: center; font-size: 12px; color: #ccc; max-width: 800px; margin: 0 auto; line-height: 1.6; font-weight: normal;}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"fda-disclaimer\">\n  *Statements on this website have not been evaluated by the FDA. These products are not intended to diagnose, treat, cure or prevent any disease. If you are taking prescription medication, have a medical condition, or are pregnant or nursing, consult your physician prior to use. Not for children. Results may vary.\n</div>",
+        "color_scheme": "accent-1",
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    }
+  },
+  "order": [
+    "footer",
+    "custom_liquid_hchjwd"
+  ]
+}
